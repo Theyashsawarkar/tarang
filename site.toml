@@ -29,3 +29,38 @@ icon = "eye"
 title = "Share"
 text = "Turn the laptop into a hotspot from the same panel."
 icon = "phone"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh tarang /home/yash/.cache/vayu-tours/wt-pub/tarang); times in seconds
+[tour]
+len = 33
+label = "A 33 second tour of tarang: wi‑fi, one key, every network nearby, the password, right there, a hotspot, one tab over"
+
+[[tour.chapters]]
+t = 0
+name = "tarang"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Wi‑Fi, one key"
+keys = ["Super", "Shift", "W"]
+
+[[tour.chapters]]
+t = 11.0
+name = "Every network nearby"
+keys = ["j", "k"]
+
+[[tour.chapters]]
+t = 15.0
+name = "The password, right there"
+keys = ["↵", "Ctrl", "S"]
+
+[[tour.chapters]]
+t = 21.4
+name = "A hotspot, one tab over"
+keys = ["Tab"]
+
+[[tour.chapters]]
+t = 28.2
+name = "Install"
+keys = []
